@@ -1,0 +1,46 @@
+Transcripción_Proyecto_Sistemas_de_aprendizaje_Anna_e_Yulia
+
+0:000 segundosHola, en este proyecto hemos realizado un análisis de criminalidad en Rusia entre los años 2008 y 2023 utilizando
+0:1010 segundosPython en Google Colop. Nuestro objetivo ha sido analizar los datos, identificar patrones y finalmente entrar en un
+0:1717 segundosmodelo de entrenar un modelo de inteligencia artificial para predicir el número de de delitos. Hemos utilizado
+0:2525 segundosdos fuentes de información. Cagle con los resultados de debidos y el Banco Mundial con las tasas de domicilios de
+0:3232 segundoshombres y mujeres. Para realizar nuestro proyecto hemos utilizado cuatro archivos CSV de dos fuentes diferentes. Uno
+0:4141 segundosprocede de Kagal y contiene 12,384 registros sobre los delitos en Rusia entre 2008 y 2023. Los otros tres
+0:4949 segundosproceden del Banco Mundial y contienen las tasas de homicidios totales de mujeres y de hombres. Esto hizo que nuestro proyecto fuera más complejo
+0:5858 segundosporque tuvimos que trabajar con varios archivos, seleccionar los datos de de Rusia, organizar las fechas y combinar los tres indicadores de Banco Mundial.
+1:071 minuto y 7 segundosDespués identificamos las variables numéricas y categóricas y representamos los resultados mediante gráficos. Por ejemplo, observamos que las tasas de
+1:161 minuto y 16 segundoshomicidios de los hombres son superiores a las de las mujeres y que existen diferencias importantes entre tipos de delito y regiones.
+1:281 minuto y 28 segundosA continuación comprobamos si había datos incompletos. Encontramos 276
+1:351 minuto y 35 segundosvalores ausentes en el número de 292 en la lista por 100,000 habitantes.
+1:441 minuto y 44 segundosAnalizamos dónde aparecen y comprobamos que no era adecuado sustituir automáticamente por valores inventados.
+1:531 minuto y 53 segundosPor eso decidimos trabajar con los registros completos conservando los datos datos originales para el resto de los análisis.
+2:062 minutos y 6 segundosDespués transformamos las variables categóricas en valores numéricos. Para ello utilizamos una técnica llamada one
+2:122 minutos y 12 segundoshot encoding que crea columnas para representar las categorías de región y tipo de delito. También aplicamos la
+2:192 minutos y 19 segundosopción de eliminar las una categoría de referencia para evitar problemas de redundancia y determinados modelos.
+2:312 minutos y 31 segundosEn estos apartados estudiamos cómo se distribuyen los datos. calculamos la la media, la mediana, la simetria y la cortosis.
+2:412 minutos y 41 segundosTambién utilizamos histogramas y diagramas de caja. Comprobamos que habían muchos valores pequeños y algunos
+2:492 minutos y 49 segundosextremadamente grandes. Por eso analizamos los valores aquí llamados outliers, diferenciando entre equipos de delito.
+3:013 minutos y 1 segundoDecidimos no eliminarlos automáticamente porque pueden representar situaciones ideales.
+3:093 minutos y 9 segundosDespués estudiamos las relaciones entre variables mediante las relaciones de Pearson y Spearmor. Utilizamos mapas de
+3:173 minutos y 17 segundoscalor, gráficas de dispersión y fire plots.
+3:223 minutos y 22 segundosEncontramos una relación positiva entre el número de delitos y su tasa por 100,000 habitantes. También observamos
+3:303 minutos y 30 segundosque relaciones muy fuertes entre las tasas de homicidios de hombres, mujeres y total del Banco Mundial. Este análisis
+3:373 minutos y 37 segundosnos ayudó a decidir qué variables utilizar posteriormente para nuestros modelos.
+3:463 minutos y 46 segundosEn este apartado creamos dos variables nuevas, el número de delito del año anterior y la tasa del
+3:543 minutos y 54 segundosaño anterior. La ideal era comprobar si los datos históricos podían ayudar a predecir los delitos futuros.
+4:034 minutos y 3 segundosLos resultados fueron interesantes. El número de delitos del año anterior presentó una corelación de 099 y con el número con el número actual.
+4:154 minutos y 15 segundosEsto nos indicó que la información histórica podría ser especialmente útil.
+4:234 minutos y 23 segundosDespués aplicamos una transformación logarítmica para reducir la asimetría de los datos. Comprobamos que las
+4:324 minutos y 32 segundosdistribuciones mejoraban considerablemente y se aproximaban más a una forma simétrica. También utilizamos
+4:404 minutos y 40 segundosstandard y min max comprobar dos métodos de escalado. Dividimos los datos cronológicamente utilizando los años
+4:504 minutos y 50 segundoshasta 2021 para entrenamiento y 2022 y 23 para prueba, evitando utilizar información futura al ajustar las escaladores.
+5:025 minutos y 2 segundosFinalmente entrenamos dos modelos con random forest. El primero utilizaba el año, la región y el tipo de delito. El
+5:115 minutos y 11 segundossegundo incorporado también los valores históricos.
+5:155 minutos y 15 segundosEvaluamos los resultados con tres métricas: MAE, RMCE y R²AD.
+5:225 minutos y 22 segundosEl modelo básico obtuvo un R al cuadrado de 0828, mientras que el modelo histórico mejoró hasta 096.
+5:335 minutos y 33 segundosAdemás, comprobamos que el número de delitos del año anterior era la variable más importante del segundo modelo.
+5:465 minutos y 46 segundosPara terminar, comprobamos nuestros modelos con un método más sencillo, utilizar directamente el número de delitos del año anterior como
+5:535 minutos y 53 segundospredicción. Encontramos algo interesante. Este método obtuvo resultados ligeramente mejores que random forest con un R al cuadrado de 0973.
+6:056 minutos y 5 segundosPor tanto, hemos comprobado que un modelo más complejo no siempre es el mejor. Con este proyecto hemos aprendido a preparar datos, analizarlos, crear
+6:136 minutos y 13 segundosnuevas variables, entrenar modelos y evaluar sus resultados. Lo más importante es que hemos seguido todo el proceso de aprendizaje automático y
+6:216 minutos y 21 segundoshemos aprendido a interpretar los resultados. incluso cuando son diferentes de lo esperado.
