@@ -1,0 +1,91 @@
+
+Transcripción:
+
+0:011 segundoHola, somos Ana yula. En este proyecto vamos a explicar lo que hemos hecho para analizar
+0:088 segundosla criminalidad entre en Rusia entre año 2008 y 2023 y para eso hemos usado con Python.
+0:1919 segundosHemos usado cuatro CSV que descargamos de dos fuentes distintos que es Cle y Banco Mundial.
+0:3131 segundosy juntamos estos TSV para hacer analítica de los datos.
+0:3838 segundosEh, eso era la complejidad de nuestro proyecto, que usamos tantos CCVs
+0:4545 segundosy para organizar los datos tenían diferentes estructuras, era complicado.
+0:5252 segundosNuestro objetivo para este trabajo era obtener los datos, compararlos entre sí.
+0:5959 segundosy poder reducir los números de delitos posibles en el futuro.
+1:111 minuto y 11 segundosEn el apartado cargamos los CSV y revisamos las información.
+1:201 minuto y 20 segundosCV de Cag tenía más de 12 registros.
+1:281 minuto y 28 segundosAh, tuvimos que analizar las variables que teníamos, que era el año, región, el
+1:351 minuto y 35 segundostipo de delito y la tasa de habitantes, pero como queríamos también revisar delitos ah
+1:451 minuto y 45 segundosasesinatos según sexo de hombre o mujer, analizamos también los eh recogemos
+1:521 minuto y 52 segundostambién los datos del Banco Mundial de tasa de homicidios entre hombres y mujeres porque los SV de Kagel no lo tenía.
+2:022 minutos y 2 segundosAh, entonces para entender mejor toda la información hemos usado las tablas y los gráficos.
+2:112 minutos y 11 segundosAsí con los gráficos en línea podemos cambiar, o sea, perdón,
+2:182 minutos y 18 segundoscomparar a los los datos según el año
+2:262 minutos y 26 segundosy con los gráficos de barra pimos comprobar según regiones.
+2:352 minutos y 35 segundosLuego vamos a con limpieza y preparación de estos datos
+2:432 minutos y 43 segundosrevisamos si nos faltaba alguna información.
+2:502 minutos y 50 segundosencontramos los valores ausentes y
+2:592 minutos y 59 segundosencontramos los valores ausentes y intentamos completarlos con los datos
+3:093 minutos y 9 segundosde interpolación, pero vimos que no era buena opción para nada y decidimos al final trabajar con
+3:183 minutos y 18 segundoslos datos completos sin que tenemos que pues inventar nada.
+3:273 minutos y 27 segundosAquí está el gráfico de interpelación y aquí nos vamos a por datos reales que al final nos hemos usado.
+3:403 minutos y 40 segundosLuego usamos Oneot Encoding. Aquí está.
+3:493 minutos y 49 segundosEh, y hicimos lo hicimos porque necesitamos renombrar
+3:593 minutos y 59 segundosa o sea, necesitamos pasar a valores ah a numérico para que machine
+4:094 minutos y 9 segundoslearning puede trabajar con estos datos.
+4:164 minutos y 16 segundosDespués estuvimos viendo cómo estaban repartidos los datos.
+4:254 minutos y 25 segundosUtilizamos estagramas para ver los datos que aparecen con mayor frecuencia.
+4:364 minutos y 36 segundosCalculamos también la media, la mediana, la simetría, la cortosis.
+4:474 minutos y 47 segundosY nos dimos cuenta que habían muchos valores muy pequeños y otros muy grandes. Entonces analizar
+4:564 minutos y 56 segundoslos SVs. Para eso usamos los gráficos de caja y el método IQR para detectar los valores extremos.
+5:165 minutos y 16 segundosY aquí se aprecia mejor.
+5:225 minutos y 22 segundosY al finalmente decidimos no eliminar estos datos porque no podían representar datos reales.
+5:345 minutos y 34 segundos¿Vale? Y ahora nos vamos con la correlación de datos.
+5:425 minutos y 42 segundosY nosotros eh buscamos relación entre las variables y usamos dos métodos que era person y Sperman. Aquí eh hemos
+5:525 minutos y 52 segundoscreamos mapas de calor y gráficos de puntos que están se presentan aquí, mapas de calor y gráfico de puntos.
+6:086 minutos y 8 segundosAquí está.
+6:096 minutos y 9 segundosque representa relación entre número de delitos y las tasas por habitantes.
+6:176 minutos y 17 segundosY luego nos vamos con ah eh
+6:276 minutos y 27 segundoscon lo que también nos damos cuenta que las tasas de homicidios por hombres y mujeres total y entre total son muy relacionados entre sí.
+6:376 minutos y 37 segundosla tabla que representa estos valores.
+6:466 minutos y 46 segundosEntonces, nos dimos cuenta de que necesitamos dos variables
+6:526 minutos y 52 segundosnuevas. Ah, utilizando la información del año anterior, ah, creamos
+7:007 minutoslas las variables nuevas.
+7:067 minutos y 6 segundosAh, que era, o sea, es delito año anterior y tasa del año anterior. Ah,
+7:137 minutos y 13 segundosporque queríamos ver que si saber el el valor histórico nos ayuda a predecer el futuro.
+7:237 minutos y 23 segundosAh, y vemos que número de delitos del año anterior tenía una relación muy fuerte con el delito actual.
+7:397 minutos y 39 segundosEntonces, decidimos usar estas variables nuevas en un segundo modelo para comparar si nos
+7:477 minutos y 47 segundosayuda predecir mejor el resultado.
+7:547 minutos y 54 segundosY ahora a ver, vamos con transformación con el escalado.
+8:048 minutos y 4 segundosAquí preparamos las variables numéricas y vimos que hay una grande diferencia
+8:128 minutos y 12 segundosentre variables más con valores más pequeños y más grandes.
+8:218 minutos y 21 segundosEntonces, usamos la transformación logarítmica.
+8:278 minutos y 27 segundosA ver, y aquí hemos creado un gráfico
+8:348 minutos y 34 segundospara analizar estos datos y probamos dos métodos que es standard scaler y min max.
+8:438 minutos y 43 segundosAquí lo tenemos presentados en estas dos tablas aquí y aquí.
+8:538 minutos y 53 segundosY también hemos creado un grafo para un gráfico para entender
+9:039 minutos y 3 segundosmejor ah eh para para entender estas
+9:129 minutos y 12 segundospara representar mejor estas formas de entrenar el modelo que el gráfico está aquí.
+9:269 minutos y 26 segundosY aquí estamos llegando ya a machine learning.
+9:329 minutos y 32 segundosEntrenamos modelo usando random forest, método que combina varios árboles de decisión para mejorar la proyección.
+9:439 minutos y 43 segundosEl primer modelo trabaja con año, región y tipo de delito. Y en el segundo hemos añadido información del año anterior.
+9:599 minutos y 59 segundosLo que hicimos es utilizar los datos para entrenar hasta 2021 y para
+10:0610 minutos y 6 segundoscomprobar, o sea, evaluar los resultados, utilizamos datos de 22 y 23.
+10:1410 minutos y 14 segundosAh, calculamos medidas de R cuadrado, Mayle y RMC.
+10:2210 minutos y 22 segundosah para poder ver y evaluar qué modelo tiene menos equivocaciones.
+10:3010 minutos y 30 segundosAh, y con eso vimos que el segundo modelo tenía resultados mucho mejores, o
+10:3710 minutos y 37 segundossea, usando datos históricos, obtenemos prediciones mucho mejores que sin usarlo.
+10:4710 minutos y 47 segundosY aquí llegamos ya a resultados y comparación final. Pues en modelo básico
+10:5410 minutos y 54 segundosal principio tenía aquí al principio tenía el cuadrado de 0828.
+11:0511 minutos y 5 segundosAquí está. Y luego se mejoró con los datos históricos a 0965 aquí.
+11:1211 minutos y 12 segundosY la variable más importante h que usamos en este modelo era el delito del año anterior. Se se representa en el gráfico que tenemos por aquí.
+11:2611 minutos y 26 segundosE y también hicimos una última prueba.
+11:3111 minutos y 31 segundosA ver, aquí comparamos a Random Forest
+11:3811 minutos y 38 segundosutilizando los delitos anteriores como predicción
+11:4711 minutos y 47 segundosdel año anterior, perdón, como predición.
+11:5011 minutos y 50 segundosY nuestro resultado era aquí que se representa en la tabla era
+11:5811 minutos y 58 segundosbastante mejor que era el R cuadrado 0973 y podemos sacar una conclusión que el modelo más complejo no es siempre mejor.
+12:1012 minutos y 10 segundosEn este proyecto aprendimos el proceso básico de machine learning.
+12:1712 minutos y 17 segundosAh, primero buscamos, organizamos los datos, limpieza, los analizamos, ah,
+12:2412 minutos y 24 segundosvemos las relaciones entre las variables y finalmente pues tuvimos que crear nuevas variables que nos ayudan a
+12:3212 minutos y 32 segundospredecir el futuro. Eh, entendemos modelos y comprobamos sus resultados con estas variables y sin ellas.
+12:4412 minutos y 44 segundosAh, también vemos que para entrenar, o sea, no solo es entrenar un modelo, sino
+12:5312 minutos y 53 segundostambién hay que entender los datos, comprobar errores y comprobar varias soluciones.
+13:0113 minutos y 1 segundoGracias. Normal.
